@@ -150,13 +150,70 @@ You can run Integration tests on the device/emulator under Android Instrumentati
 有事早奏：在持续集成系统运行集成测试，测试通过方可完成编译。
 Fail early: run Integration tests during the CI and fail the build if some of the tests fail.
 
+8. 开发者设置菜单
 8. Developer Settings Menu (aka Debug Drawer)
 
-
+这个debug编译菜单允许启用／禁止像Stetho,LeakCanary,TinyDancer这些工具，模拟／改变应用的某些行为。
 Such menu in your debug builds allows you enable/disable tools like Stetho, LeakCanary, TinyDancer, mock/change some behavior of the app and so on.
 
+可以不用修改代码而动态改变和检查应用的能力将大大节约我们以及QA团队的时间。
 Ability to change and inspect the app on the fly without need in changing the code will save tons of your and QA team's time.
 
+有事早奏：像LeakCanary之类的工具在分析系统收到真实用户发生的崩溃报告前检测到问题。教会QA团队作为可接受测试一部分在每次发版前使用这些工具。
 Fail early: tools like LeakCanary will help you detect problems before you receive crash reports from real users into your analytics system. Teach your QA team to use such tools as a part of acceptance tests before each release.
 
+钦此。
 That's it.
+
+请思考你的开发文化，和团队成员讨论这个主题，作为输出，你团队开发过程和你正在构建的产品的质量将会牛逼闪闪的提升！
+Please think about your development culture, discuss the topic with your team members and, as a result, your development process and quality of the product you're building can be significantly improved!
+ 
+[QualityMatters app](https://github.com/artem-zinnatullin/qualitymatters)
+
+现在，你对完全遵守这些规则的实例应用感兴趣了？来自Jake Wharton的一个[U2020](https://github.com/JakeWharton/u2020)从设计上遵循了绝大部分规则. 另一个全部遵守这些规则的有[QualityMatters app](https://github.com/artem-zinnatullin/qualitymatters)应用。
+So, you're interested in a sample app that follows all these rules? There is a U2020 from Jake Wharton that follows most of these rules just by design. And here is QualityMatters app that follows all of these rules.
+
+[QualityMatters app](https://github.com/artem-zinnatullin/qualitymatters)希望你能找到美丽新事物，有趣的事：
+QualityMatters app, hope you'll find something new and interesting:
+
+单元测试
+Unit tests;
+
+集成测试
+Integration tests;
+
+功能测试
+Functional tests;
+
+静态代码分析
+Static code analyzers;
+
+代码覆盖
+Code coverage;
+
+开发者设置菜单
+Developer Settings Menu;
+
+MVP，RxJava, Dagger2, Retrofit2，等等；
+MVP, RxJava, Dagger 2, Retrofit 2, …;
+
+致谷歌的公开信
+Open letter to Google
+
+如前所述，#qualitymatters > #perfmatters:
+As said before, #qualitymatters > #perfmatters:
+
+请发布更多关于测试的内容！
+Please post more content about testing!
+
+请进行测试（单元测试，集成测试，功能测试）所有库和实例应用。
+Please test (unit, integration, functional) libraries and sample apps.
+
+安卓需要一个高大上的模拟器，而不是现在矮戳穷慢的仿真器，因为Robolectric是...有用，真的，但应该有更好点的方式。
+Android Needs A Simulator, Not An Emulator, because Robolectric is… it's helpful, no doubt, but there should be a better way.
+
+一起吧，Google＋社区，让我们修复安卓开发文化。
+Together, Google + Community, we can fix Android Development Culture.
+
+我们需要安卓开发文化。这里是文档。[#qualitymatters](https://twitter.com/hashtag/qualitymatters)
+We need Android Development Culture. And this is The Document. #qualitymatters
