@@ -59,7 +59,7 @@ Fail early: do not be the only developer in the project who writes maintainable 
 静态代码分析可以在发布产品之前发现代码的问题。同样，代码审查时也很有帮助。
 Static code analysis allows you find issues in your code before you ship it to production. Also, it greatly helps on code review.
 
-安卓Line，FindBugs, PMD， SonarQube, FB Infer,等等。
+安卓Lint，FindBugs, PMD， SonarQube, FB Infer,等等。
 Android Lint, FindBugs, PMD, SonarQube, FB Infer, etc.
 
 有事早奏：在持续集成系统运行静态分析工具，并把他们发现警告（而非仅限于错误时）就中断编译示警。
